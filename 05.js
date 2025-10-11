@@ -8,11 +8,11 @@ function simpleCalculator(n1, n2, operator){
     } else if(operator === 'add'){
        let result = (numOne, numTwo) => numOne + numTwo;
        console.log(result(n1, n2));
-    } else if(operator === 'substract'){
+    } else if(operator === 'subtract'){
        let result = (numOne, numTwo) => numOne - numTwo;
        console.log(result(n1, n2));
     }   
-}simpleCalculator(5,
-5,
-'multiply'
+}simpleCalculator(50,
+13,
+'subtract'
 )
